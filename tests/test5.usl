@@ -1,0 +1,6 @@
+// Prueba de errores semánticos: variables no declaradas
+
+int x = 10;
+y = 15; // Error: 'y' no ha sido declarada
+
+x = x + z; // Error: 'z' no ha sido declarada

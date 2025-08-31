@@ -1,0 +1,11 @@
+// Prueba de errores semánticos: Incompatibilidad de tipos (solo enteros)
+
+int x = 10;
+int y = 20;
+
+int z = x + y; // OK
+
+// int a = x + "hola"; // Esto causaría un error si tuviéramos strings
+
+// int b = 5; // OK
+// string c = b; // Esto causaría un error si tuviéramos strings

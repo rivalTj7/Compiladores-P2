@@ -1,0 +1,5 @@
+// Prueba de error semántico: re-declaración
+
+int x;
+string y;
+int x; // Error: 'x' ya fue declarada.
